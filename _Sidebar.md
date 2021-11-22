@@ -6,11 +6,11 @@
 
 [ :hammer_and_wrench: Concept](#)
 
-# :green_heart: Vue
+# Vue
 
 [:framed_picture: Frameworks](#)
 
-[:cyclone: Learning Vue](#)
+[:green_heart: Learning Vue](#)
 
 [:unlock: Conclusion](#)
 
