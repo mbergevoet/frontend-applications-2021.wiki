@@ -6,7 +6,7 @@
 
 [ :hammer_and_wrench: Concept](#)
 
-# Vue
+# :green_heart: Vue
 
 [:framed_picture: Frameworks](#)
 
